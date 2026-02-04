@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Text Demo</title>
+    <style>
+        /*For the positions of the divs*/
+        .divCanvas {
+            float: left;
+            width: auto;
+        }
+
+        .divControls {
+            float: left;
+            padding: 20px;
+            width: 200px;
+            /*auto;*/
+        }
+
+        @font-face {
+            font-family: 'Megaton';
+            src: url('fonts/Megaton.otf') format('opentype');
+        }
+
+        @font-face {
+            font-family: 'andreas-signature';
+            src: url('fonts/andreas-signature.otf') format('opentype');
+        }
+    </style>
+</head>
+
+<body>
+    <div class="divCanvas">
+        <canvas id="canvas" width="1280" height="720" style="border:1px solid #000000;"></canvas><br>
+    </div>
+
+    <!--Temporary controls-->
+    <div class="divControls">
+
+        <label id="labelMainMode">Main Mode</label><br>
+        <select id="mainMode">
+            <option value="stroke" >Stroke</option>
+            <option value="fill" selected>Fill</option>
+        </select><br><br>
+        <label id="labelMainFontColor">Main Color</label><br>
+        <input id="mainColor" type="color" minlength="7" maxlength="7" value="#00FF00"><br><br>
+
+        <label id="labelEchoMode">Echo Mode</label><br>
+        <select id="echoMode">
+            <option value="stroke" selected>Stroke</option>
+            <option value="fill">Fill</option>
+        </select><br><br>
+        <label id="labelEcho1Color">Echo 1 Color</label><br>
+        <input id="echo1Color" type="color" minlength="7" maxlength="7" value="#00FFFF"><br><br>
+
+        <label id="labelEcho2Color">Echo 2 Color</label><br>
+        <input id="echo2Color" type="color" minlength="7" maxlength="7" value="#00FFFF"><br><br>
+
+        <label id="labelEcho3Color">Echo 3 Color</label><br>
+        <input id="echo3Color" type="color" minlength="7" maxlength="7" value="#00FFFF"><br><br>
+
+        <label id="labelEcho4Color">Echo 4 Color</label><br>
+        <input id="echo4Color" type="color" minlength="7" maxlength="7" value="#00FFFF"><br><br>
+
+        <label id="labelEcho5Color">Echo 5 Color</label><br>
+        <input id="echo5Color" type="color" minlength="7" maxlength="7" value="#00FFFF"><br><br>
+
+        <label id="labelMirror">Mirror</label>
+        <input id="checkMirror" type="checkbox" checked><br>
+
+        <label id="labelMask">Mask</label>
+        <input id="checkMask" type="checkbox" checked><br>
+
+        <br>
+        <label id="labelWeight">Count</label><br>
+        <input id="rangeWeight" type="range" min="0" max="5" value="4"><br>
+
+        <label id="labelDecorationDistance">Distance</label><br>
+        <input id="rangeDecorationDistance" type="range" min="0" max="100" value="50"><br>
+
+        <label id="labelGap">Gap</label><br>
+        <input id="rangeGap" type="range" min="0" max="50" value="0"><br>
+        <br>
+
+    </div>
+    <div class="divControls">
+
+        <label id="labelText">Test Text</label><br>
+        <textarea id="areaText" value="Testing">Testing</textarea><br>
+
+        <label id="labelFontSize">fontSize</label><br>
+        <input id="rangeFontSize" type="range" min="10" max="500" value="60"><br>
+
+        <label id="labelStroke">strokeWidth</label><br>
+        <input id="rangeStroke" type="range" min="1" max="5" value="1"><br>
+
+        <label id="labelAngle">Angle</label><br>
+        <input id="rangeAngle" type="range" min="-180" max="180" value="90"><br>
+        <br>
+
+        <br>
+        <label id="labelFontFamily">font family</label><br>
+        <select id="selectFontFamily">
+            <option value="Arial">Arial</option>
+            <option value="Megaton">Megaton</option>
+            <option value="andreas-signature">andreas-signature</option>
+            <option value="Impact">Impact</option>
+            <option value="Courier">Courier</option>
+        </select>
+        <br>
+
+        <br>
+        <label id="labelFontWeight">font weight</label><br>
+        <select id="selectFontWeight">
+            <option value="">None</option>
+            <option value="Bold">Bold</option>
+        </select>
+        <br>
+
+        <br>
+        <label id="labelFontStyle">font style</label><br>
+        <select id="selectFontStyle">
+            <option value="">None</option>
+            <option value="Italic">Italic</option>
+        </select>
+        <br>
+        <br>
+
+        <label id="labelGradient">Gradient</label>
+        <input id="checkGradient" type="checkbox"><br><br>
+        <label id="labelGradientControl">Show Graident Control</label>
+        <input id="checkShowControl" type="checkbox" checked><br><br>
+        <label id="labelStartColor">Start Color</label><br>
+        <input id="gradientStartColor" type="color" minlength="7" maxlength="7" value="#00FF00"><br><br>
+        <label id="labelMiddelColor">Middle Color</label><br>
+        <input id="gradientMiddleColor" type="color" minlength="7" maxlength="7" value="#FF0000"><br><br>
+        <label id="labelEndColor">End Color</label><br>
+        <input id="gradientEndColor" type="color" minlength="7" maxlength="7" value="#0000FF"><br><br>
+    </div>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/fontfaceobserver/2.1.0/fontfaceobserver.standalone.js"></script>
+
+    <script src="src/script.js"></script>
+</body>
+
+</html>
